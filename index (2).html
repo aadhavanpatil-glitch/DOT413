@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="DOT413 - Crafting Digital Excellence Beyond Imagination. Premium luxury technology innovation.">
+    <meta name="keywords" content="DOT413, luxury technology, innovation, precision, premium">
+    <meta name="theme-color" content="#000000">
+    <title>DOT413 - Crafting Digital Excellence Beyond Imagination</title>
+    
+    <style>
+        /* ============================================================================
+           GLOBAL STYLES & CSS VARIABLES
+           ============================================================================ */
+        :root {
+            --primary-black: #000000;
+            --primary-white: #ffffff;
+            --secondary-gray: #1a1a1a;
+            --tertiary-gray: #2d2d2d;
+            --accent-silver: #e5e7eb;
+            --space-gray: #4a5568;
+            --glass-light: rgba(255, 255, 255, 0.08);
+            --glass-medium: rgba(255, 255, 255, 0.12);
+            --glass-dark: rgba(255, 255, 255, 0.04);
+            --text-primary: #ffffff;
+            --text-secondary: rgba(255, 255, 255, 0.7);
+            --text-tertiary: rgba(255, 255, 255, 0.5);
+            --gradient-primary: linear-gradient(135deg, #ffffff 0%, #e5e7eb 100%);
+            --gradient-accent: linear-gradient(135deg, #4a5568 0%, #2d2d2d 100%);
+            --transition-smooth: all 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+            --transition-fast: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+            --shadow-elevated: 0 20px 60px rgba(0, 0, 0, 0.4);
+            --shadow-subtle: 0 4px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+
+        body {
+            background: var(--primary-black);
+            color: var(--text-primary);
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+            font-weight: 400;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* ============================================================================
+           TYPOGRAPHY
+           ============================================================================ */
+        h1, h2, h3, h4, h5, h6 {
+            font-weight: 600;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+        }
+
+        h1 {
+            font-size: clamp(3rem, 12vw, 8rem);
+            font-weight: 700;
+            letter-spacing: -0.03em;
+        }
+
+        h2 {
+            font-size: clamp(2rem, 6vw, 3.5rem);
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        h3 {
+            font-size: clamp(1.5rem, 4vw, 2rem);
+            font-weight: 600;
+        }
+
+        p {
+            font-size: clamp(1rem, 2vw, 1.125rem);
+            color: var(--text-secondary);
+            letter-spacing: -0.01em;
+        }
+
+        .subtitle {
+            font-size: clamp(1.125rem, 3vw, 1.5rem);
+            color: var(--text-secondary);
+            font-weight: 300;
+            letter-spacing: -0.01em;
+        }
+
+        .caption {
+            font-size: 0.875rem;
+            color: var(--text-tertiary);
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+
+        /* ============================================================================
+           BUTTONS & INTERACTIVE ELEMENTS
+           ============================================================================ */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.875rem 2rem;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: var(--transition-fast);
+            border: none;
+            position: relative;
+            overflow: hidden;
+            letter-spacing: 0.02em;
+        }
+
+        .btn-primary {
+            background: var(--primary-white);
+            color: var(--primary-black);
+            box-shadow: 0 10px 40px rgba(255, 255, 255, 0.15);
+        }
+
+        .btn-primary:hover {
+            background: var(--accent-silver);
+            transform: translateY(-2px);
+            box-shadow: 0 20px 50px rgba(255, 255, 255, 0.25);
+        }
+
+        .btn-secondary {
+            background: var(--glass-medium);
+            color: var(--primary-white);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+        }
+
+        .btn-secondary:hover {
+            background: var(--glass-light);
+            border-color: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        /* ============================================================================
+           CONTAINER & LAYOUT
+           ============================================================================ */
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 0 1rem;
+            }
+        }
+
+        /* ============================================================================
+           HERO SECTION
+           ============================================================================ */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            padding: 2rem;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(ellipse at 50% 50%, rgba(74, 85, 104, 0.1) 0%, transparent 70%);
+            z-index: 0;
+            animation: floatingGradient 8s ease-in-out infinite;
+        }
+
+        @keyframes floatingGradient {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(-20px, -20px); }
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100vw;
+            height: 100vh;
+            background: radial-gradient(circle, rgba(229, 231, 235, 0.03) 0%, transparent 70%);
+            animation: floatingGradientReverse 10s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes floatingGradientReverse {
+            0%, 100% { transform: translate(0, 0); }
+            50% { transform: translate(30px, 30px); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            text-align: center;
+            max-width: 900px;
+            animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            opacity: 0;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .hero h1 {
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #ffffff 0%, #e5e7eb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero .subtitle {
+            margin-bottom: 3rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.2s;
+            opacity: 0;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+            justify-content: center;
+            flex-wrap: wrap;
+            animation: fadeInUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards 0.4s;
+            opacity: 0;
+        }
+
+        .scroll-indicator {
+            position: absolute;
+            bottom: 2rem;
+            left: 50%;
+            transform: translateX(-50%);
+            animation: bounce 2s infinite;
+            opacity: 0.6;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateX(-50%) translateY(0); }
+            50% { transform: translateX(-50%) translateY(-10px); }
+        }
+
+        /* ============================================================================
+           BRAND STORY SECTION
+           ============================================================================ */
+        .brand-story {
+            padding: 8rem 2rem;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .brand-story::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -50%;
+            width: 200%;
+            height: 100%;
+            background: radial-gradient(circle at 30% 50%, rgba(74, 85, 104, 0.05) 0%, transparent 70%);
+            z-index: 0;
+            animation: floatingGradient 12s ease-in-out infinite;
+        }
+
+        .brand-story-content {
+            position: relative;
+            z-index: 1;
+            max-width: 900px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .brand-story h2 {
+            margin-bottom: 2rem;
+            opacity: 0;
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            animation-delay: 0.1s;
+        }
+
+        .brand-story p {
+            font-size: 1.25rem;
+            line-height: 1.8;
+            opacity: 0;
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            animation-delay: 0.2s;
+        }
+
+        /* ============================================================================
+           FEATURES SECTION
+           ============================================================================ */
+        .features {
+            padding: 8rem 2rem;
+            position: relative;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            padding: 2.5rem;
+            border-radius: 1.5rem;
+            background: var(--glass-medium);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+            opacity: 0;
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .feature-card:nth-child(1) { animation-delay: 0.1s; }
+        .feature-card:nth-child(2) { animation-delay: 0.2s; }
+        .feature-card:nth-child(3) { animation-delay: 0.3s; }
+        .feature-card:nth-child(4) { animation-delay: 0.4s; }
+
+        .feature-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.1) 0%, transparent 80%);
+            opacity: 0;
+            transition: opacity 0.6s ease;
+            z-index: -1;
+        }
+
+        .feature-card:hover {
+            background: var(--glass-light);
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-8px);
+            box-shadow: 0 20px 50px rgba(255, 255, 255, 0.1);
+        }
+
+        .feature-card:hover::before {
+            opacity: 1;
+        }
+
+        .feature-icon {
+            width: 3rem;
+            height: 3rem;
+            background: linear-gradient(135deg, rgba(229, 231, 235, 0.3), rgba(74, 85, 104, 0.3));
+            border-radius: 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 1rem;
+            color: var(--primary-white);
+        }
+
+        .feature-card p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* ============================================================================
+           PRODUCT SHOWCASE SECTION
+           ============================================================================ */
+        .showcase {
+            padding: 8rem 2rem;
+            position: relative;
+        }
+
+        .showcase-item {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            margin-bottom: 8rem;
+            opacity: 0;
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .showcase-item:nth-child(even) {
+            grid-template-columns: 1fr 1fr;
+            direction: rtl;
+        }
+
+        .showcase-item:nth-child(even) > * {
+            direction: ltr;
+        }
+
+        .showcase-item:nth-child(1) { animation-delay: 0.1s; }
+        .showcase-item:nth-child(2) { animation-delay: 0.2s; }
+        .showcase-item:nth-child(3) { animation-delay: 0.3s; }
+
+        .showcase-content h2 {
+            margin-bottom: 1.5rem;
+        }
+
+        .showcase-content p {
+            margin-bottom: 1.5rem;
+            max-width: 500px;
+        }
+
+        .showcase-image {
+            position: relative;
+            height: 400px;
+            border-radius: 1rem;
+            overflow: hidden;
+            background: linear-gradient(135deg, rgba(74, 85, 104, 0.1), rgba(45, 45, 45, 0.1));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .showcase-image::before {
+            content: '✦';
+            font-size: 4rem;
+            color: rgba(255, 255, 255, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .showcase-item {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .showcase-item:nth-child(even) {
+                grid-template-columns: 1fr;
+                direction: ltr;
+            }
+
+            .showcase-image {
+                height: 300px;
+            }
+        }
+
+        /* ============================================================================
+           EXPERIENCE SECTION
+           ============================================================================ */
+        .experience {
+            padding: 8rem 2rem;
+            position: relative;
+            background: linear-gradient(135deg, rgba(74, 85, 104, 0.03) 0%, rgba(45, 45, 45, 0.03) 100%);
+        }
+
+        .experience-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .experience h2 {
+            margin-bottom: 4rem;
+            text-align: center;
+            opacity: 0;
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 2rem;
+            margin-bottom: 4rem;
+        }
+
+        .stat-item {
+            text-align: center;
+            padding: 2rem;
+            border-radius: 1rem;
+            background: var(--glass-dark);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            opacity: 0;
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .stat-item:nth-child(1) { animation-delay: 0.1s; }
+        .stat-item:nth-child(2) { animation-delay: 0.2s; }
+        .stat-item:nth-child(3) { animation-delay: 0.3s; }
+        .stat-item:nth-child(4) { animation-delay: 0.4s; }
+
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            background: linear-gradient(135deg, #ffffff 0%, #e5e7eb 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 0.5rem;
+            counter-increment: stat-counter;
+        }
+
+        .stat-label {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+        }
+
+        /* ============================================================================
+           TESTIMONIALS SECTION
+           ============================================================================ */
+        .testimonials {
+            padding: 8rem 2rem;
+            position: relative;
+        }
+
+        .testimonials h2 {
+            margin-bottom: 3rem;
+            text-align: center;
+            opacity: 0;
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .testimonial-card {
+            padding: 2.5rem;
+            border-radius: 1.5rem;
+            background: var(--glass-medium);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: var(--transition-smooth);
+            opacity: 0;
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .testimonial-card:nth-child(1) { animation-delay: 0.1s; }
+        .testimonial-card:nth-child(2) { animation-delay: 0.2s; }
+        .testimonial-card:nth-child(3) { animation-delay: 0.3s; }
+
+        .testimonial-card:hover {
+            background: var(--glass-light);
+            border-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-8px);
+        }
+
+        .testimonial-text {
+            margin-bottom: 1.5rem;
+            font-size: 1rem;
+            line-height: 1.8;
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-avatar {
+            width: 3rem;
+            height: 3rem;
+            border-radius: 50%;
+            background: linear-gradient(135deg, rgba(229, 231, 235, 0.3), rgba(74, 85, 104, 0.3));
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .author-info h4 {
+            color: var(--primary-white);
+            margin-bottom: 0.25rem;
+        }
+
+        .author-info .caption {
+            color: var(--text-tertiary);
+        }
+
+        /* ============================================================================
+           CONTACT SECTION
+           ============================================================================ */
+        .contact {
+            padding: 8rem 2rem;
+            position: relative;
+            background: linear-gradient(135deg, rgba(74, 85, 104, 0.05) 0%, rgba(45, 45, 45, 0.05) 100%);
+        }
+
+        .contact-content {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .contact h2 {
+            margin-bottom: 1rem;
+            opacity: 0;
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        .contact p {
+            margin-bottom: 3rem;
+            opacity: 0;
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            animation-delay: 0.1s;
+        }
+
+        .contact-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+            opacity: 0;
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            animation-delay: 0.2s;
+        }
+
+        .form-group {
+            position: relative;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 1rem 1.5rem;
+            border-radius: 0.75rem;
+            background: var(--glass-medium);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            color: var(--primary-white);
+            font-size: 1rem;
+            transition: var(--transition-fast);
+            font-family: inherit;
+        }
+
+        .form-input::placeholder {
+            color: var(--text-tertiary);
+        }
+
+        .form-input:focus {
+            outline: none;
+            background: var(--glass-light);
+            border-color: rgba(255, 255, 255, 0.3);
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+        }
+
+        textarea.form-input {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        .form-submit {
+            align-self: center;
+            width: 100%;
+            margin-top: 1rem;
+        }
+
+        /* ============================================================================
+           FOOTER
+           ============================================================================ */
+        footer {
+            padding: 4rem 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            position: relative;
+        }
+
+        .footer-content {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h4 {
+            margin-bottom: 1.5rem;
+            color: var(--primary-white);
+        }
+
+        .footer-section p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+            margin-bottom: 0.5rem;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: var(--transition-fast);
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-white);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .social-link {
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 0.5rem;
+            background: var(--glass-medium);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: var(--transition-fast);
+        }
+
+        .social-link:hover {
+            background: var(--glass-light);
+            color: var(--primary-white);
+            border-color: rgba(255, 255, 255, 0.2);
+        }
+
+        .footer-bottom {
+            padding-top: 2rem;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .copyright {
+            color: var(--text-tertiary);
+            font-size: 0.85rem;
+        }
+
+        .footer-legal {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .footer-legal a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 0.85rem;
+            transition: var(--transition-fast);
+        }
+
+        .footer-legal a:hover {
+            color: var(--primary-white);
+        }
+
+        @media (max-width: 768px) {
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .footer-legal {
+                justify-content: center;
+            }
+        }
+
+        /* ============================================================================
+           SCROLL ANIMATIONS
+           ============================================================================ */
+        .scroll-reveal {
+            opacity: 0;
+            transform: translateY(40px);
+        }
+
+        .scroll-reveal.visible {
+            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* ============================================================================
+           RESPONSIVE DESIGN
+           ============================================================================ */
+        @media (max-width: 1024px) {
+            h1 {
+                font-size: clamp(2.5rem, 10vw, 4rem);
+            }
+
+            h2 {
+                font-size: clamp(1.75rem, 5vw, 2.5rem);
+            }
+
+            .features-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .stats-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: clamp(2rem, 8vw, 3rem);
+            }
+
+            h2 {
+                font-size: clamp(1.5rem, 4vw, 2rem);
+            }
+
+            .brand-story {
+                padding: 4rem 1.5rem;
+            }
+
+            .features {
+                padding: 4rem 1.5rem;
+            }
+
+            .features-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .showcase {
+                padding: 4rem 1.5rem;
+            }
+
+            .showcase-item {
+                margin-bottom: 4rem;
+            }
+
+            .experience {
+                padding: 4rem 1.5rem;
+            }
+
+            .stats-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonials {
+                padding: 4rem 1.5rem;
+            }
+
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact {
+                padding: 4rem 1.5rem;
+            }
+
+            .hero-buttons {
+                flex-direction: column;
+                width: 100%;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: clamp(1.75rem, 7vw, 2.5rem);
+            }
+
+            h2 {
+                font-size: clamp(1.25rem, 3vw, 1.75rem);
+            }
+
+            .hero {
+                padding: 1rem;
+                min-height: auto;
+                padding-top: 6rem;
+                padding-bottom: 4rem;
+            }
+
+            .hero h1 {
+                margin-bottom: 1rem;
+            }
+
+            .hero .subtitle {
+                margin-bottom: 2rem;
+                font-size: 1rem;
+            }
+
+            .brand-story {
+                padding: 3rem 1rem;
+            }
+
+            .features {
+                padding: 3rem 1rem;
+            }
+
+            .feature-card {
+                padding: 1.5rem;
+            }
+
+            .showcase {
+                padding: 3rem 1rem;
+            }
+
+            .showcase-image {
+                height: 250px;
+            }
+
+            .experience {
+                padding: 3rem 1rem;
+            }
+
+            .testimonials {
+                padding: 3rem 1rem;
+            }
+
+            .contact {
+                padding: 3rem 1rem;
+            }
+
+            footer {
+                padding: 2rem 1rem;
+            }
+
+            .scroll-indicator {
+                bottom: 1rem;
+            }
+        }
+
+        /* ============================================================================
+           DARK MODE OPTIMIZATION
+           ============================================================================ */
+        @media (prefers-reduced-motion: reduce) {
+            * {
+                animation: none !important;
+                transition: none !important;
+            }
+        }
+
+        /* ============================================================================
+           ACCESSIBILITY
+           ============================================================================ */
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: var(--primary-black);
+            }
+        }
+
+        /* Loading animation for page */
+        @keyframes pageLoad {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        body {
+            animation: pageLoad 0.5s ease-out;
+        }
+    </style>
+</head>
+<body>
+    <!-- ============================================================================
+         HERO SECTION
+         ============================================================================ -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>DOT413</h1>
+            <p class="subtitle">Crafting Digital Excellence Beyond Imagination</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('features').scrollIntoView({ behavior: 'smooth' })">Explore</button>
+                <button class="btn btn-secondary" onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })">Get Started</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <svg width="20" height="30" viewBox="0 0 20 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 1V25M1 15L10 24L19 15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+    </section>
+
+    <!-- ============================================================================
+         BRAND STORY SECTION
+         ============================================================================ -->
+    <section class="brand-story" id="story">
+        <div class="container">
+            <div class="brand-story-content">
+                <h2>The Future of Innovation</h2>
+                <p>
+                    DOT413 represents the pinnacle of technological innovation, where precision meets imagination. 
+                    We believe in creating products that transcend expectations, setting new standards for what's 
+                    possible in the digital world. Every detail is meticulously crafted to deliver an extraordinary 
+                    experience that inspires and empowers.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================================
+         FEATURES SECTION
+         ============================================================================ -->
+    <section class="features" id="features">
+        <div class="container">
+            <h2 style="margin-bottom: 4rem; text-align: center;">Key Features</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Innovation</h3>
+                    <p>Cutting-edge technology that pushes boundaries and redefines possibilities in every aspect.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h3>Precision</h3>
+                    <p>Meticulous attention to detail ensures every element is perfectly calibrated for excellence.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🚀</div>
+                    <h3>Performance</h3>
+                    <p>Lightning-fast processing and seamless operation deliver unparalleled speed and efficiency.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">✓</div>
+                    <h3>Reliability</h3>
+                    <p>Enterprise-grade stability ensures your critical operations run flawlessly, always available.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================================
+         PRODUCT SHOWCASE SECTION
+         ============================================================================ -->
+    <section class="showcase" id="showcase">
+        <div class="container">
+            <h2 style="margin-bottom: 4rem; text-align: center;">Premium Products</h2>
+            <div class="showcase-item">
+                <div class="showcase-content">
+                    <h3>DOT413 Pro</h3>
+                    <p>Experience the next generation of technological excellence with our flagship Pro model. 
+                    Designed for professionals who demand the absolute best in performance and aesthetics.</p>
+                    <button class="btn btn-primary">Learn More</button>
+                </div>
+                <div class="showcase-image"></div>
+            </div>
+            <div class="showcase-item">
+                <div class="showcase-content">
+                    <h3>DOT413 Studio</h3>
+                    <p>Unleash your creativity with our Studio edition, engineered specifically for designers, 
+                    artists, and visionaries who push creative boundaries every single day.</p>
+                    <button class="btn btn-primary">Learn More</button>
+                </div>
+                <div class="showcase-image"></div>
+            </div>
+            <div class="showcase-item">
+                <div class="showcase-content">
+                    <h3>DOT413 Enterprise</h3>
+                    <p>Built for large-scale operations requiring uncompromising performance, security, and scalability 
+                    to power your most demanding organizational infrastructure.</p>
+                    <button class="btn btn-primary">Learn More</button>
+                </div>
+                <div class="showcase-image"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================================
+         EXPERIENCE SECTION
+         ============================================================================ -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <h2>By The Numbers</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Clients Worldwide</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="99">0</div>
+                    <div class="stat-label">% Uptime Guarantee</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Countries Served</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="24">0</div>
+                    <div class="stat-label">Hour Support</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================================
+         TESTIMONIALS SECTION
+         ============================================================================ -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2>Trusted By Industry Leaders</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "DOT413 has completely transformed how we approach technology. The precision and 
+                        attention to detail is unmatched in the industry."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">A</div>
+                        <div class="author-info">
+                            <h4>Alex Chen</h4>
+                            <span class="caption">CEO, TechVision Inc</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "The reliability and performance of DOT413 has been crucial to our operational success. 
+                        Highly recommended for any serious organization."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">S</div>
+                        <div class="author-info">
+                            <h4>Sarah Mitchell</h4>
+                            <span class="caption">CTO, Digital Futures</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        "An exceptional product backed by exceptional service. DOT413 has exceeded our 
+                        expectations at every turn."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">M</div>
+                        <div class="author-info">
+                            <h4>Marcus Rodriguez</h4>
+                            <span class="caption">Founder, Innovation Labs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================================
+         CONTACT SECTION
+         ============================================================================ -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-content">
+                <h2>Get In Touch</h2>
+                <p>Join thousands of satisfied clients experiencing the DOT413 difference. Start your journey today.</p>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input 
+                            type="text" 
+                            class="form-input" 
+                            placeholder="Your Name" 
+                            required
+                            aria-label="Name"
+                        >
+                    </div>
+                    <div class="form-group">
+                        <input 
+                            type="email" 
+                            class="form-input" 
+                            placeholder="your@email.com" 
+                            required
+                            aria-label="Email"
+                        >
+                    </div>
+                    <div class="form-group">
+                        <textarea 
+                            class="form-input" 
+                            placeholder="Tell us about your project..." 
+                            required
+                            aria-label="Message"
+                        ></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary form-submit">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================================================
+         FOOTER
+         ============================================================================ -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>DOT413</h4>
+                    <p>Crafting digital excellence beyond imagination.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Twitter">𝕏</a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">in</a>
+                        <a href="#" class="social-link" aria-label="Instagram">📷</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Products</h4>
+                    <ul class="footer-links">
+                        <li><a href="#showcase">DOT413 Pro</a></li>
+                        <li><a href="#showcase">DOT413 Studio</a></li>
+                        <li><a href="#showcase">DOT413 Enterprise</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Company</h4>
+                    <ul class="footer-links">
+                        <li><a href="#story">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="copyright">&copy; 2024 DOT413. All rights reserved.</div>
+                <div class="footer-legal">
+                    <a href="#">Privacy</a>
+                    <a href="#">Terms</a>
+                    <a href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ============================================================================
+         JAVASCRIPT
+         ============================================================================ -->
+    <script>
+        // ============================================================================
+        // SCROLL REVEAL ANIMATIONS
+        // ============================================================================
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const scrollObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach(el => {
+            scrollObserver.observe(el);
+        });
+
+        // ============================================================================
+        // COUNTER ANIMATION
+        // ============================================================================
+        const counterObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting && !entry.target.dataset.counted) {
+                    entry.target.dataset.counted = 'true';
+                    animateCounters(entry.target);
+                }
+            });
+        }, { threshold: 0.5 });
+
+        document.querySelectorAll('.stat-number').forEach(el => {
+            counterObserver.observe(el);
+        });
+
+        function animateCounters(element) {
+            const target = parseInt(element.dataset.target);
+            const duration = 2000;
+            const startTime = Date.now();
+            const startValue = 0;
+
+            function updateCounter() {
+                const now = Date.now();
+                const progress = Math.min((now - startTime) / duration, 1);
+                const value = Math.floor(startValue + (target - startValue) * easeOutQuad(progress));
+                
+                element.textContent = value;
+
+                if (progress < 1) {
+                    requestAnimationFrame(updateCounter);
+                }
+            }
+
+            function easeOutQuad(t) {
+                return t * (2 - t);
+            }
+
+            updateCounter();
+        }
+
+        // ============================================================================
+        // FORM HANDLING
+        // ============================================================================
+        const contactForm = document.getElementById('contactForm');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                
+                // Get form data
+                const formData = new FormData(contactForm);
+                
+                // Show success message
+                const button = contactForm.querySelector('button');
+                const originalText = button.textContent;
+                button.textContent = 'Message Sent ✓';
+                button.disabled = true;
+                
+                // Reset form
+                contactForm.reset();
+                
+                // Reset button after 3 seconds
+                setTimeout(() => {
+                    button.textContent = originalText;
+                    button.disabled = false;
+                }, 3000);
+            });
+        }
+
+        // ============================================================================
+        // SMOOTH SCROLL BEHAVIOR
+        // ============================================================================
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#' && document.querySelector(href)) {
+                    e.preventDefault();
+                    document.querySelector(href).scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // ============================================================================
+        // PARALLAX EFFECT FOR HERO
+        // ============================================================================
+        let ticking = false;
+
+        window.addEventListener('scroll', () => {
+            if (!ticking) {
+                window.requestAnimationFrame(() => {
+                    const scrolled = window.pageYOffset;
+                    const hero = document.querySelector('.hero');
+                    
+                    if (hero && scrolled < window.innerHeight) {
+                        hero.style.opacity = 1 - (scrolled / window.innerHeight) * 0.3;
+                    }
+                    
+                    ticking = false;
+                });
+                ticking = true;
+            }
+        });
+
+        // ============================================================================
+        // ENHANCE ANIMATIONS ON LOAD
+        // ============================================================================
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '1';
+        });
+
+        // ============================================================================
+        // MOBILE MENU HANDLING
+        // ============================================================================
+        let lastScrollTop = 0;
+        const navbar = document.querySelector('nav');
+
+        window.addEventListener('scroll', () => {
+            let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+            
+            if (scrollTop > 100) {
+                if (navbar) {
+                    navbar.style.background = 'rgba(0, 0, 0, 0.8)';
+                    navbar.style.backdropFilter = 'blur(10px)';
+                }
+            } else {
+                if (navbar) {
+                    navbar.style.background = 'transparent';
+                    navbar.style.backdropFilter = 'none';
+                }
+            }
+            
+            lastScrollTop = scrollTop <= 0 ? 0 : scrollTop;
+        });
+
+        // ============================================================================
+        // ACCESSIBILITY: Focus visible management
+        // ============================================================================
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Tab') {
+                document.body.classList.add('keyboard-nav');
+            }
+        });
+
+        document.addEventListener('mousedown', () => {
+            document.body.classList.remove('keyboard-nav');
+        });
+
+        // ============================================================================
+        // PERFORMANCE: Lazy load images if needed
+        // ============================================================================
+        if ('IntersectionObserver' in window) {
+            const imageObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const img = entry.target;
+                        if (img.dataset.src) {
+                            img.src = img.dataset.src;
+                            img.removeAttribute('data-src');
+                            observer.unobserve(img);
+                        }
+                    }
+                });
+            });
+
+            document.querySelectorAll('img[data-src]').forEach(img => {
+                imageObserver.observe(img);
+            });
+        }
+
+        // ============================================================================
+        // CONSOLE EASTER EGG
+        // ============================================================================
+        console.log(
+            '%c✦ DOT413 ✦',
+            'font-size: 20px; color: #fff; font-weight: bold; text-shadow: 0 0 10px rgba(255,255,255,0.3);'
+        );
+        console.log(
+            '%cCrafting Digital Excellence Beyond Imagination',
+            'font-size: 12px; color: #e5e7eb; font-style: italic;'
+        );
+    </script>
+</body>
+</html>
